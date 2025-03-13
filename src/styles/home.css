@@ -1,0 +1,56 @@
+.hero-section {
+    overflow: hidden;
+    position: relative;
+    min-height: 720px;
+}
+
+.hero-section #hero-bg {
+    opacity: 0.4;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.hero-section #hero-content {
+    position: relative;
+    padding-top: 300px;
+    font-size: 4rem;
+    text-align: center;
+    font-family: open-sans;
+}
+
+.hr {
+    border: 25px solid gray;
+}
+
+#connectcard {
+    width: 20rem;
+    height: 14rem;
+    padding: 1rem;
+    color: white;
+    background-color: black;
+    font-size: 3.25rem;
+    font-family: carlito;
+    border: none;
+    border-radius: 0.5rem;
+    border-style: solid;
+    border-color: blanchedalmond;
+}
+
+#sc-btn {
+    background-color: #F26F23;
+    font-size: 1.5rem;
+}
+
+#yt-btn {
+    font-size: 1.5rem;
+}
+
+#fb-btn {
+    font-size: 1.5rem;
+}
+
+#abimg {
+    max-height: 680px;
+}
