@@ -1,3 +1,10 @@
+.calistoga-regular {
+    font-family: "Calistoga", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
 .hero-section {
     overflow: hidden;
     position: relative;
@@ -17,7 +24,11 @@
     padding-top: 300px;
     font-size: 4rem;
     text-align: center;
-    font-family: open-sans;
+    font-family: "Calistoga";
+}
+
+.navbar {
+    font-size: 1.2rem;
 }
 
 .hr {

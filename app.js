@@ -6,10 +6,6 @@ app.get('/', (req, res) => {
     res.render('home')
 });
 
-app.post('/', (req, res) => {
-    res.render('home')
-});
-
 app.listen(3000, () => {
     console.log('open on port 3000')
 })

@@ -1,0 +1,32 @@
+Frontend
+
+Home:
+- Body Styling (background)
+- Edit Imgs for hero section
+- Hero section sizing
+- Hero section font/text styling
+- Auto carousel for hero img(s)?
+- Navbar font styling
+- Navbar Background
+- Spacing/styling for video previews
+- YouTube API for latest work
+- Events structure
+- Connect structure
+- About me img
+- About me bio
+- Touch up about me styling
+- Footer styling
+
+Gallery:
+- Continue img catalougue
+- Make responsive hover for Imgs
+- img descriptions
+- JS functionality
+- Footer import
+
+Timeline:
+- Structure Timeline
+- Style sidebar (nav buttons)
+- style timeline content
+
+Backend
