@@ -1,14 +1,15 @@
-.calistoga-regular {
-    font-family: "Calistoga", serif;
-    font-weight: 400;
-    font-style: normal;
-}
+/* @font-face {
+    font-family: Calistoga;
+    src: url(https://fonts.google.com/specimen/Calistoga);
+} */
 
+/* @import url(https://fonts.google.com/specimen/Calistoga); */
 
 .hero-section {
     overflow: hidden;
     position: relative;
-    min-height: 720px;
+    width: 100%;
+    min-height: 935px;
 }
 
 .hero-section #hero-bg {
@@ -16,7 +17,6 @@
     position: absolute;
     top: 0;
     left: 0;
-    width: 100%;
 }
 
 .hero-section #hero-content {
@@ -24,7 +24,7 @@
     padding-top: 300px;
     font-size: 4rem;
     text-align: center;
-    font-family: "Calistoga";
+    font-family: Calistoga;
 }
 
 .navbar {
@@ -33,6 +33,11 @@
 
 .hr {
     border: 25px solid gray;
+}
+
+#vid {
+    width: 480px;
+    box-shadow: rgba(96, 94, 94, 0.56) 0px 22px 70px 4px;
 }
 
 #connectcard {

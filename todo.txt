@@ -28,5 +28,6 @@ Timeline:
 - Structure Timeline
 - Style sidebar (nav buttons)
 - style timeline content
+- footer import
 
 Backend
