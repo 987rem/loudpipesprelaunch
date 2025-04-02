@@ -9,8 +9,16 @@ app.set('view engine', 'ejs')
 app.set('views', path.join(__dirname, 'views'))
 
 app.get('/', (req, res) => {
-    res.send('home')
+    res.render('home')
 });
+
+app.get('/gallery', (req, res) => {
+    res.render('gallery')
+})
+
+app.get('/timeline', (req, res) => {
+    res.render('timeline')
+})
 
 app.listen(3000, () => {
     console.log('open on port 3000')
