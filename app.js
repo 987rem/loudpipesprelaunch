@@ -20,6 +20,10 @@ app.get('/timeline', (req, res) => {
     res.render('timeline')
 })
 
+app.get('/contact', (req, res) => {
+    res.render('contact')
+})
+
 app.listen(3000, () => {
     console.log('open on port 3000')
 })
