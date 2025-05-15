@@ -1,33 +1,30 @@
 Frontend
 
 Home:
-- Body Styling (background)
-- Edit Imgs for hero section
-- Hero section sizing
-- Hero section font/text styling
-- Auto carousel for hero img(s)?
-- Navbar font styling
-- Navbar Background
-- Spacing/styling for video previews
-- YouTube API for latest work
-- Events structure
-- Connect structure
-- About me img
-- About me bio
-- Touch up about me styling
-- Footer styling
+- body background
+- hero image scaling
+- hero text formatting
+- format headings
+- video Spacing
+- video styling
+- soundcloud Spacing
+- soundcloud styling
+- events formatting
+- about heading
+- contact functionality
+- scroll animations in js
 
 Gallery:
-- Continue img catalougue
-- Make responsive hover for Imgs
-- img descriptions
-- JS functionality
-- Footer import
+- add page nav
+- collect Imgs
+- js hover descriptions
 
 Timeline:
-- Structure Timeline
-- Style sidebar (nav buttons)
-- style timeline content
-- footer import
+- type draft (meet with dad)
+- page nav
+- timeline format
 
 Backend
+- format ejs middleware
+- outline error handling
+- config security packages

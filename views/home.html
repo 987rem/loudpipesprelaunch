@@ -23,8 +23,7 @@
   </section>
 
   <!-- navbar -->
-  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top" data-bs-theme="dark" style="font-family: open-sans;"
-    id="nav">
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top" data-bs-theme="dark" id="nav">
     <div class="container-fluid">
       <a class="navbar-brand" href="#"></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -34,7 +33,7 @@
       <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
         <ul class="navbar-nav">
           <li class="nav-item">
-            <a class="nav-link px-2" aria-current="page" href="../views/home1.html">Home</a>
+            <a class="nav-link px-2" aria-current="page" href="../views/home.html">Home</a>
           </li>
           <li class="nav-item px-2">
             <a class="nav-link" href="../views/home.html#connect">Connect</a>
@@ -53,13 +52,17 @@
     </div>
   </nav>
 
+  <!-- divide -->
+  <!-- <hr class="hr my-0"> -->
+
+  <!-- video previews -->
   <section>
     <div class="container mb-4">
-      <div class="row">
-        <div class="col-md-4">
-          <h1>Neil's latest work:</h1>
-        </div>
-        <div class="col-md-4 justify-content-end">
+      <div class="d-flex align-items-center justify-content-center py-4">
+        <h1 style="font-family: 'Montserrat', sans-serif;">Check out Neil's latest videos:</h1>
+      </div>
+      <div>
+        <div class="d-flex align-items-center justify-content-center py-1" id="vid" style="text-align: center;">
           <iframe width="920" height="480" src="https://www.youtube.com/embed/ggSddqUq1mg?si=lgMNrOx5mAS2e__K"
             title="YouTube video player" frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -69,48 +72,57 @@
     </div>
   </section>
 
-  <!-- events -->
+
+  <!-- soundcloud previews -->
   <section>
-    <h1>EVENTS PLACEHOLDER</h1>
+    <div>
+      <iframe width="720" height="240" scrolling="no" frameborder="no"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1064332648&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false"></iframe>
+
+    </div>
   </section>
 
-  <!-- socials -->
-  <section class="py-3 py-md-5" id="connect">
+  <!-- events -->
+  <section class="py-4 py-md-5" id="events">
     <div class="container">
-      <div class="row gy-3 gy-md-4 gy-lg-0 align-items-lg-center">
-        <div class="col-12 col-lg-4">
-          <div class="d-flex justify-content-center mb-3">
-            <h1>Connect with Neil</h1>
+      <div class="row">
+        <div class="col-lg-6 mb-4">
+          <div class="card">
+            <img class="card-img-top" src="" alt="">
+
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on
+                the card title and make up the bulk
+                of the card's content.
+              </p>
+
+              <a href="#" class="btn btn-outline-primary btn-sm">
+                Card link
+              </a>
+              <a href="#" class="btn btn-outline-secondary btn-sm">
+                <i class="far fa-heart"></i></a>
+            </div>
           </div>
         </div>
-        <div class="col-12 col-lg-8">
-          <div class="row justify-content-xl-center">
-            <div class="">
-              <div class="d-flex justify-content-evenly">
-                <div class="card text-center mb-3 mx-1" id="connectcard" style="width: 18rem;">
-                  <div class="card-body">
-                    <h5 class="card-title">Soundcloud</h5>
-                    <h6 class="card-text">Check out Neil's latest tunes!<br></h6>
-                    <a href="#" id="sc-btn" class="btn btn-lg"><i class="fa-brands fa-soundcloud"></i></a>
-                  </div>
-                </div>
+        <div class="col-lg-6 mb-4">
+          <div class="card">
+            <img class="card-img-top" src="" alt="">
 
-                <div class="card text-center mb-3 mx-1" id="connectcard" style="width: 18rem;">
-                  <div class="card-body">
-                    <h5 class="card-title">Youtube</h5>
-                    <h6 class="card-text">Neil's video content</h6>
-                    <a href="#" id="yt-btn" class="btn btn-danger btn-lg"><i class="fa-brands fa-youtube"></i></a>
-                  </div>
-                </div>
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the
+                card title and make up the bulk of the
+                card's content.
+              </p>
 
-                <div class="card text-center mb-3 mx-1" id="connectcard" style="width: 18rem;">
-                  <div class="card-body">
-                    <h5 class="card-title">Facebook</h5>
-                    <h6 class="card-text">Posts and updates!</h6>
-                    <a href="#" id="fb-btn" class="btn btn-primary btn-lg"><i class="fa-brands fa-facebook"></i></a>
-                  </div>
-                </div>
-              </div>
+              <a href="#" class="btn btn-outline-primary btn-sm">
+                Card link
+              </a>
+              <a href="#" class="btn btn-outline-secondary btn-sm">
+                <i class="far fa-heart"></i></a>
             </div>
           </div>
         </div>
@@ -118,21 +130,26 @@
     </div>
   </section>
 
+  </div>
+
   <!-- about me -->
   <section class="py-3 py-md-5" id="about">
     <div class="container">
       <div class="row gy-3 gy-md-4 gy-lg-0 align-items-lg-center">
         <div class="col-12 col-lg-6">
-          <img class="img-fluid rounded" loading="lazy" src="../imgs/pipes.jpg" alt="About" id="abimg">
+          <img class="img-fluid rounded" loading="lazy" src="../imgs/LSPL.jpg" alt="About" id="abimg">
         </div>
         <div class="col-12 col-lg-6">
           <div class="row justify-content-xl-center">
             <div class="col-12 col-xl-10">
               <h2 class="mb-3">About Neil</h2>
-              <p class="lead fs-4 mb-3 mb-xl-5">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam ratione
-                facere nobis hic quas minima aut et dignissimos impedit facilis doloribus nostrum incidunt quis officia
+              <p class="lead fs-4 mb-3 mb-xl-5">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam
+                ratione
+                facere nobis hic quas minima aut et dignissimos impedit facilis doloribus nostrum incidunt quis
+                officia
                 molestiae illum consequatur, similique cumque.
-                Quasi ut debitis aperiam rem commodi laborum similique cum vero, repudiandae sunt ipsam cupiditate iusto
+                Quasi ut debitis aperiam rem commodi laborum similique cum vero, repudiandae sunt ipsam cupiditate
+                iusto
                 nostrum neque numquam voluptate libero ullam quos blanditiis doloremque nihil perspiciatis maxime
                 exercitationem animi? Facilis.</p>
               <a type="button" class="btn bsb-btn-xl btn-outline-primary rounded-pill" href="timeline.html">See
@@ -145,23 +162,78 @@
   </section>
 
   <!-- footer -->
-  <div class="container mt-4">
-    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top position-relative">
-      <a href="home.html" class="col-md-4 d-flex  mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
-        <b>Neil</b></a>
+  <footer class="footer">
 
-      <div
-        class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
-        <p class="col-md-4 mb-0 text-body-secondary">℠2025 indev</p>
+    <!-- top footer -->
+    <div class="bg-dark py-3 py-md-4 py-xl-8 border-top border-light-subtle">
+      <div class="container overflow-hidden">
+        <div class="row gy-3 gy-md-5 gy-xl-0 align-items-sm-center">
+          <div class="col-xs-12 col-sm-6 col-xl-3 order-0 order-xl-0">
+            <div class="footer-logo-wrapper text-center text-sm-start">
+              <h3 style="font-family: 'Quintessential';">Loud Pipes Save Lives</h3>
+            </div>
+          </div>
+
+          <div class="col-xs-12 col-xl-6 order-2 order-xl-1">
+            <ul class="nav justify-content-center">
+              <li class="nav-item">
+                <a class="nav-link link-secondary px-2 px-md-3" href="../views/contact.ejs">Contact</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link link-secondary px-2 px-md-3" href="../views/timeline.html">Timeline</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link link-secondary px-2 px-md-3" href="../views/gallery.html">Gallery</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-xs-12 col-sm-6 col-xl-3 order-1 order-xl-2">
+            <div class="social-media-wrapper">
+              <ul class="list-unstyled m-0 p-0 d-flex justify-content-center justify-content-sm-end">
+                <li class="px-1" style="size: 3rem;">
+                  <a href="https://soundcloud.com/neil-anderson-8" class="btn btn-lg" title="Soundcloud">
+                    <i class="fa-brands fa-soundcloud"></i>
+                  </a>
+                </li>
+                <li class="px-1">
+                  <a href="" class="btn btn-lg" title="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                  </a>
+                </li>
+                <li class="px-1">
+                  <a href="" class="btn btn-lg" title="Bandcamp">
+                    <i class="fa-brands fa-bandcamp"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
+    </div>
+    <!-- lower footer -->
+    <div class="bg-dark py-2 py-md-4 border-top border-light-subtle">
+      <div class="container overflow-hidden">
+        <div class="row">
+          <div class="col">
+            <div class="footer-copyright-wrapper text-center">
+              Updated April 2025
+            </div>
+            <div class="credits text-secondary text-center mt-2 fs-8">
+              Built and Maintained by Jamie Anderson
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-      <ul class="nav col-md-4 justify-content-end">
-        <li class="nav-item">
-          <a class="nav-link" href="https://github.com/987rem"><i class="fa-brands fa-github"></i></a>
-        </li>
-      </ul>
-    </footer>
-  </div>
+  </footer>
+
+
+
+
+
 
   <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
     integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"

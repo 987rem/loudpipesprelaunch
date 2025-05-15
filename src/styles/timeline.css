@@ -1,5 +1,14 @@
-nav {
-    font-family: open-sans;
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bitter:ital,wght@0,100..900;1,100..900&family=Calistoga&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quintessential&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+.navbar {
+    font-family: 'Bitter', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: white;
+}
+
+#footbtm {
+    font-family: 'bitter', sans-serif;
 }
 
 #btn-back-to-top {

@@ -1,5 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Calistoga&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quintessential&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bitter:ital,wght@0,100..900;1,100..900&family=Calistoga&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quintessential&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
 
+p {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* .header {
+    background: url("../styles/") no-repeat top center fixed;
+    background-size: cover;
+    height: 935px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    color: white;
+    text-align: center;
+    font-size: 50px;
+} */
 
 .hero-section {
     overflow: hidden;
@@ -20,12 +35,12 @@
     padding-top: 300px;
     font-size: 4rem;
     text-align: center;
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Bitter', sans-serif;
     font-weight: bold;
 }
 
 .navbar {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Bitter', sans-serif;
     font-size: 1.2rem;
     font-weight: 400;
     color: white;
@@ -35,11 +50,24 @@
     border: 25px solid gray;
 }
 
+#header {
+    font-size: 5rem;
+    color: blanchedalmond;
+}
+
 #vid {
-    width: 930px;
+    width: 730px;
     border-width: 5px;
     border-style: inset;
     /* box-shadow: rgba(96, 94, 94, 0.56) 0px 22px 70px 4px; */
+}
+
+#events p {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#events h5 {
+    font-family: 'Times New Roman', Times, serif;
 }
 
 #connectcard {
@@ -56,19 +84,10 @@
     border-color: blanchedalmond;
 }
 
-#sc-btn {
-    background-color: #F26F23;
-    font-size: 1.5rem;
-}
-
-#yt-btn {
-    font-size: 1.5rem;
-}
-
-#fb-btn {
-    font-size: 1.5rem;
-}
-
 #abimg {
     max-height: 680px;
+}
+
+#footbtm {
+    font-family: 'bitter', sans-serif;
 }

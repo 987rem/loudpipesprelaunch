@@ -1,8 +1,11 @@
 const express = require('express');
 const path = require('path');
 const ejsMate = require('ejs-mate');
+const helmet = require('helmet');
 
 const app = express();
+
+app.use(helmet())
 
 app.engine('ejs', ejsMate)
 app.set('view engine', 'ejs')
