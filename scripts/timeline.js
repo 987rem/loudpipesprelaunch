@@ -1,18 +1,3 @@
-// const images = Array.from(document.querySelectorAll('img'));
-
-const hov = images.forEach(image => {
-    let title = image.getAttribute('title');
-
-    if (title) {
-        image.insertAdjacentHTML('afterEnd', `<p class="caption">${title}</p>`);
-    }
-});
-
-onmouseover = (event) => {
-    return hov;
-};
-
-
 let mybutton = document.getElementById("btn-back-to-top");
 
 window.onscroll = function () {

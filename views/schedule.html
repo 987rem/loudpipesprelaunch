@@ -10,16 +10,29 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Anton&family=Calistoga&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quintessential&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="../src/styles/home.css">
+    <link rel="stylesheet" href="../styles/timeline.css">
 </head>
 
 <body data-bs-theme="dark">
 
-    <section>
-        <div class="container">
-            <h1 style="font-size: 20rem;">INDEV</h1>
-            <h1 style="font-size: 20rem;">INDEV</h1>
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1 class="hero-title">
+                This page is currently under construction...
+            </h1>
+
+            <h2 class="hero-subtitle">
+                Check back in later to hear Neil's story!
+            </h2>
+
+            <button type="button" class="hero-button" onclick="location.href='tours.html'">
+                Home
+            </button>
+
         </div>
+
     </section>
 
     <!-- footer -->
@@ -38,13 +51,14 @@
                     <div class="col-xs-12 col-xl-6 order-2 order-xl-1">
                         <ul class="nav justify-content-center">
                             <li class="nav-item">
-                                <a class="nav-link link-secondary px-2 px-md-3" href="#!">Contact</a>
+                                <a class="nav-link link-secondary px-2 px-md-3" href="../views/contact.ejs">Contact</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link link-secondary px-2 px-md-3" href="#!">Timeline</a>
+                                <a class="nav-link link-secondary px-2 px-md-3"
+                                    href="../views/timeline.html">Timeline</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link link-secondary px-2 px-md-3" href="#!">Gallery</a>
+                                <a class="nav-link link-secondary px-2 px-md-3" href="../views/gallery.html">Gallery</a>
                             </li>
                         </ul>
                     </div>
@@ -53,18 +67,19 @@
                         <div class="social-media-wrapper">
                             <ul class="list-unstyled m-0 p-0 d-flex justify-content-center justify-content-sm-end">
                                 <li class="px-1" style="size: 3rem;">
-                                    <a href="" class="btn btn-lg">
+                                    <a href="https://soundcloud.com/neil-anderson-8" class="btn btn-lg"
+                                        title="Soundcloud">
                                         <i class="fa-brands fa-soundcloud"></i>
                                     </a>
                                 </li>
                                 <li class="px-1">
-                                    <a href="" class="btn btn-lg">
+                                    <a href="https://www.youtube.com/@loudpipesrock" class="btn btn-lg" title="YouTube">
                                         <i class="fa-brands fa-youtube"></i>
                                     </a>
                                 </li>
                                 <li class="px-1">
-                                    <a href="" class="btn btn-lg">
-                                        <i class="fa-brands fa-facebook"></i>
+                                    <a href="https://loudpipesrock.bandcamp.com/" class="btn btn-lg" title="Bandcamp">
+                                        <i class="fa-brands fa-bandcamp"></i>
                                     </a>
                                 </li>
                             </ul>
@@ -79,7 +94,7 @@
                 <div class="row">
                     <div class="col">
                         <div class="footer-copyright-wrapper text-center" id="footbtm">
-                            Updated May 2025
+                            Updated July 2025
                         </div>
                         <div class="credits text-secondary text-center mt-2 fs-8" id="footbtm">
                             Built and Maintained by Jamie Anderson
@@ -90,6 +105,7 @@
         </div>
 
     </footer>
+
 
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
         integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"

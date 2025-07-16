@@ -1,30 +1,38 @@
 Frontend
 
+- Responsive display fixes
+
 Home:
-- body background
-- hero image scaling
-- hero text formatting
 - format headings
-- video Spacing
-- video styling
-- soundcloud Spacing
-- soundcloud styling
-- events formatting
-- about heading
+- section spacing
+- heading colors
+- video spacing/borders
+- soundcloud cards spacing/background
 - contact functionality
 - scroll animations in js
 
-Gallery:
-- add page nav
-- collect Imgs
-- js hover descriptions
-
 Timeline:
-- type draft (meet with dad)
-- page nav
 - timeline format
+- page navigation
+
+Gallery:
+- indev marker (temporary)
+- page heading w desc (for final page)
+- update image catalouge and backstories
+- slight size adjust to img columns
+- hover animation
+- text description/photo creds on hover
 
 Backend
+
+App:
 - format ejs middleware
 - outline error handling
 - config security packages
+
+
+
+From dad:
+- About section body
+- SoundCloud
+- Timeline draft
