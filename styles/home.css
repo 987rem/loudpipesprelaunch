@@ -3,6 +3,8 @@
 body {
     margin: 0;
     padding: 0;
+    min-width: 100vw;
+    overflow-x: hidden;
 }
 
 .hero {
@@ -19,6 +21,7 @@ body {
     position: absolute;
     top: 0;
     left: 0;
+    right: 0;
     width: 100%;
     height: 100%;
     background: url(../imgs/newhero.jpg);
@@ -72,11 +75,17 @@ body {
 }
 
 .navbar {
-    font-family: 'Bitter', sans-serif;
+    font-family: 'newsreader', sans-serif;
     font-size: 1.2rem;
     font-weight: 400;
     color: white;
-    background-color: black;
+    background: #476078;
+    background: linear-gradient(90deg, rgba(71, 96, 120, 1) 0%, rgba(71, 46, 52, 1) 50%, rgba(86, 74, 85, 1) 100%);
+}
+
+.nav-link {
+    font-family: 'newsreader', sans-serif;
+    font-size: 1.2rem;
 }
 
 body {
@@ -84,18 +93,42 @@ body {
     background: linear-gradient(90deg, rgba(71, 96, 120, 1) 0%, rgba(71, 46, 52, 1) 50%, rgba(86, 74, 85, 1) 100%);
 }
 
+.animation {
+    opacity: 0;
+    transform: translateX(200px);
+    transition: all 0.2s ease-out;
+    transition-delay: 0.1s;
+}
+
+.scroll-animation {
+    opacity: 1;
+    transform: translateX(0);
+}
+
 p {
     font-family: 'Times New Roman', Times, serif;
 }
 
-/* #vid {
-    width: 730px;
-    border-width: 5px;
-    border-style: inset;
-} */
+.video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 #abimg {
     max-height: 680px;
+}
+
+#abbtn {
+    background-color: #476078;
+    color: white;
+    border: 0px solid #d8d1d4;
+    border-radius: 12px;
+    font-family: 'bitter', sans-serif;
+    font-size: 1.125rem;
+    font-weight: 0;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 #footbtm {

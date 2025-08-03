@@ -1,38 +1,19 @@
+Backend
+App:
+- format ejs middleware
+- outline error handling
+- config security packages
+
 Frontend
 
-- Responsive display fixes
-
 Home:
-- format headings
-- section spacing
-- heading colors
-- video spacing/borders
-- soundcloud cards spacing/background
-- contact functionality
-- scroll animations in js
+- upcoming collaberations
 
 Timeline:
 - timeline format
 - page navigation
 
 Gallery:
-- indev marker (temporary)
-- page heading w desc (for final page)
-- update image catalouge and backstories
-- slight size adjust to img columns
 - hover animation
 - text description/photo creds on hover
-
-Backend
-
-App:
-- format ejs middleware
-- outline error handling
-- config security packages
-
-
-
-From dad:
-- About section body
-- SoundCloud
-- Timeline draft
+- page heading w desc (for final page)

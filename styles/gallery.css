@@ -1,10 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bitter:ital,wght@0,100..900;1,100..900&family=Calistoga&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quintessential&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bitter:ital,wght@0,100..900;1,100..900&family=Calistoga&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Quintessential&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    width: 100vw;
+    overflow-x: hidden;
+}
 
 .navbar {
-    font-family: 'Bitter', sans-serif;
+    font-family: 'newsreader', sans-serif;
     font-size: 1.2rem;
     font-weight: 400;
     color: white;
+}
+
+.nav-link {
+    font-family: 'newsreader', sans-serif;
+    font-size: 1.2rem;
 }
 
 #btn-back-to-top {
