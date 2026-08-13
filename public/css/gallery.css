@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Anton&family=Bitter:ital,wght@0,100..900;1,100..900&family=Calistoga&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fugaz+One&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Lavishly+Yours&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Quintessential&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    width: 100vw;
+    overflow-x: hidden;
+    background: black;
+}
+
+html,
+.bod {
+    scrollbar-width: thin;
+    scrollbar-color: #4d4d4d #0d0d0d;
+}
+
+/* Chrome, Safari, Edge (WebKit) */
+html::-webkit-scrollbar,
+.bod::-webkit-scrollbar {
+    width: 10px;
+}
+
+html::-webkit-scrollbar-track,
+.bod::-webkit-scrollbar-track {
+    background: #0d0d0d;
+}
+
+html::-webkit-scrollbar-thumb,
+.bod::-webkit-scrollbar-thumb {
+    background-color: #4d4d4d;
+    border-radius: 6px;
+    border: 2px solid #0d0d0d;
+}
+
+html::-webkit-scrollbar-thumb:hover,
+.bod::-webkit-scrollbar-thumb:hover {
+    background-color: #6b6b6b;
+}
+
+html::-webkit-scrollbar-button,
+.bod::-webkit-scrollbar-button {
+    display: none;
+}
+
+.navbar {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: white;
+    background: black;
+    background-color: black;
+}
+
+#navani {
+    text-decoration: none;
+    position: relative;
+    transition: 0.2s;
+}
+
+#navani::before {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    bottom: 0;
+    left: 50%;
+    background-color: #A6A6A6;
+    transition: all 0.2s;
+}
+
+#navani:hover::before {
+    width: 100%;
+    left: 0;
+}
+
+.nav-link {
+    font-family: 'DM Mono', sans-serif;
+    font-size: 1.4rem;
+}
+
+.darkhov:hover {
+    filter: brightness(65%);
+    transform: scale (1.02);
+}
+
+.darkhov {
+    transition-duration: 0.3s;
+}
+
+#btn-back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+}
+
+.signi {
+    border-top: 1px #5d5d5d;
+    font-family: 'DM Mono';
+}
+
+.afoot {
+    font-family: 'Quintessential';
+    text-decoration: none;
+    color: white;
+    size: 3em;
+}
+
+.socasc {
+    color: #ff5500;
+}
+
+.socayt {
+    color: #FF0000;
+}
+
+.socabc {
+    color: #629aa9;
+}
+
+.soca:hover {
+    filter: brightness(90%);
+    color: white;
+    transition: 0.1s;
+}
+
+a {
+    text-decoration: none;
+}

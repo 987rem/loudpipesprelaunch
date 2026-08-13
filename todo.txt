@@ -1,19 +1,67 @@
-Backend
-App:
-- format ejs middleware
-- outline error handling
-- config security packages
-
-Frontend
-
+Pre Q226 Ship::
 Home:
-- upcoming collaberations
+- hero section slider
+- scrollbar styles
+- youtube most recent
+- header spacing
+- soundcloud player css
+- soundcloud most recent js
 
-Timeline:
-- timeline format
-- page navigation
+Projects:
+- anchor subheading
+- padding/spacing between sections
+- section layout overhaul
+- section transitions
+- section content (lock in on research)
 
 Gallery:
-- hover animation
+- fix jump button
+- intro/heading
+- photo descriptions
+
+
+Post Q226 Ship::
+
+Home:
+- dynamic hero section (Play with text styles, dynamic imgs, etc.)
+- dynamic/animated background (either have lighting follow mouse or flat ani)
+- add dynamic newsboard (just style, will code backend later for admin edit perms)
+- flexbox social media stuff
+- dynamic updates for social media content (update most recent with JS)
+- home width bug fix
+- footer update
+- add developer note/update signature
+
+Projects:
+- intro design (dynamic)
+- outline project sections
+- collect discography for each project (include text with hidden links to music)
+- upcoming projects/jump shortcut
+- link all collaborater projects
+- footer makeover
+
+Gallery:
+- nav overhaul
 - text description/photo creds on hover
 - page heading w desc (for final page)
+- style back to top btn
+- center on click/photo descriptions
+- alt text for photos
+
+Gen:
+- heroku update
+- update npm packages
+- offload to github
+- favicon/branding
+
+ideas:
+- developer note
+- scrollable soundcloud catalouge
+- signable guest book
+- contact box styling + contact for bug reports (swal)
+- storefront (for new music and stuff)
+- admin auth for push updates
+
+to discuss with dad:
+- default color palette
+- logo for favicon/nav brand
